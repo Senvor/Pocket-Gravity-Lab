@@ -12,19 +12,17 @@ A portable, interactive physics laboratory for exploring gravity and orbital mec
 
 ---
 
-> **Status: in progress.** This is an early-stage hardware project. The KiCad project is set up and the schematic has been started, but there's no PCB layout or firmware yet.
-
 ## What is it?
 
-Pocket Gravity Lab is a handheld device for playing with gravity and orbits. The plan is to run real-time physics simulations on a small screen and control them with physical buttons and inputs, all on custom embedded hardware.
+Pocket Gravity Lab is a handheld device for playing with gravity and orbits. The plan is to run real-time physics simulations on a small screen and control them with physical buttons and inputs, all on custom embedded hardware. It's built with C++ and designed for the **Teensy 4.1**.
 
-It's built with C++ and designed for the **Teensy 4.1**.
+It's a work in progress, and still early. The KiCad project is set up and the schematic has been started, but there's no PCB layout or firmware yet.
 
 ## Planned Features
 
-- **Real-time simulations** of gravity and orbital mechanics
-- **Physical controls** to interact with the simulation
-- **Portable embedded hardware**, small enough to carry around
+- **Real-time simulations** of gravity and orbital mechanics.
+- **Physical controls** to interact with the simulation.
+- **Portable embedded hardware**, small enough to carry around.
 
 ## Where it's at
 
@@ -35,6 +33,23 @@ It's built with C++ and designed for the **Teensy 4.1**.
 | PCB layout | Not started |
 | Firmware (C++) | Not started |
 | Enclosure | Not started |
+
+## Getting Started
+
+### Dependencies
+
+- [KiCad](https://www.kicad.org/) to open the schematic and PCB (the files were saved with KiCad 10)
+
+### Installing
+
+```
+git clone https://github.com/Senvor/Pocket-Gravity-Lab.git
+cd Pocket-Gravity-Lab
+```
+
+### Opening it
+
+Open `Pocket Gravity Lab.kicad_pro` in KiCad, then open the schematic from the project window.
 
 ## Tech Stack
 
@@ -51,6 +66,10 @@ Pocket-Gravity-Lab/
 ├── Pocket Gravity Lab.kicad_pcb   # PCB layout (empty for now)
 └── LICENSE
 ```
+
+## AI Usage
+
+<!-- TODO: one or two lines on how you used AI here -->
 
 ## License
 
