@@ -14,9 +14,9 @@ A portable, interactive physics laboratory for exploring gravity and orbital mec
 
 ## What is it?
 
-Pocket Gravity Lab is a handheld device for playing with gravity and orbits. The plan is to run real-time physics simulations on a small screen and control them with physical buttons and inputs, all on custom embedded hardware. The firmware will be written in C++ for the **Teensy 4.1**.
+Pocket Gravity Lab is a handheld Device for playing with Gravity and Orbits. The plan is to run real-time physics simulations on a small screen and control them with physical buttons and inputs, all on custom embedded hardware. The firmware will be written in C++ for the **Teensy 4.1**.
 
-It's a work in progress and still early. The KiCad project is set up and the schematic has been started, but there's no PCB layout or firmware yet.
+It's a Work in Progress and still early. The KiCad project is set up and the schematic has been started, but there's no PCB layout or firmware yet.
 
 ## Planned Features
 
